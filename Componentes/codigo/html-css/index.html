@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DesignSchool — componentes HTML/CSS</title>
+<link rel="stylesheet" href="../../Fontes/arquivos/fontes.css">
+<link rel="stylesheet" href="componentes.css">
+</head>
+<body>
+<h1>Componentes DesignSchool</h1>
+<p>Demo viva. Troque as variáveis em <code>componentes.css</code> pelos
+tokens da biblioteca escolhida.</p>
+
+<section class="ds-card">
+  <h2>Nível de fofura</h2>
+  <p><strong style="font-size:40px">1000</strong></p>
+  <div class="ds-progresso" role="progressbar" aria-valuenow="100"
+       aria-valuemin="0" aria-valuemax="100"><div style="width:100%"></div></div>
+  <p>
+    <button class="ds-botao" id="jogar">Jogar</button>
+    <button class="ds-botao ds-botao--secundario" id="voltar">Voltar</button>
+    <button class="ds-botao" disabled>Desabilitado</button>
+  </p>
+  <p>
+    <button class="ds-chip" aria-pressed="true">Popular</button>
+    <button class="ds-chip" aria-pressed="false">Novo</button>
+    <button class="ds-chip" aria-pressed="false">Favoritos</button>
+  </p>
+  <label class="ds-campo">Buscar experiência
+    <input type="search" placeholder="Nome do jogo">
+  </label>
+  <p>Notificações
+    <button class="ds-switch" role="switch" aria-checked="true"
+            aria-label="Notificações"></button>
+  </p>
+  <button class="ds-botao ds-botao--secundario" id="abrir-modal">
+    Abrir folha modal</button>
+</section>
+
+<dialog class="ds-modal" id="modal">
+  <h2>Folha modal</h2>
+  <p>Conteúdo sólido, ação primária clara e saída óbvia.</p>
+  <button class="ds-botao" id="fechar-modal">Entendi</button>
+</dialog>
+
+<div class="ds-toast" id="toast" role="status">Salvo com sucesso</div>
+
+<nav class="ds-barra" aria-label="Principal">
+  <button aria-current="page">Início</button>
+  <button>Buscar</button>
+  <button>Perfil</button>
+</nav>
+
+<script src="componentes.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* DesignSchool — @font-face das fontes abertas incluídas. */
+@font-face{font-family:"Inter";src:url("Inter-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Roboto";src:url("Roboto-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("Montserrat-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("Nunito-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("IBMPlexSans-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("JetBrainsMono-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("SpaceGrotesk-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Arimo";src:url("Arimo-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url("OpenSans-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Poppins";src:url("Poppins-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url("Poppins-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Lato";src:url("Lato-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Lato";src:url("Lato-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("PlayfairDisplay-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Quicksand";src:url("Quicksand-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Rubik";src:url("Rubik-Variavel.ttf") format("truetype");font-weight:100 900;font-display:swap}

@@ -1,0 +1,335 @@
+{
+  "versao": "0.2.0",
+  "arquivos": [
+    {
+      "caminho": "Fontes/arquivos/Arimo-Variavel.ttf",
+      "bytes": 496268,
+      "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca"
+    },
+    {
+      "caminho": "Fontes/arquivos/IBMPlexSans-Variavel.ttf",
+      "bytes": 537244,
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3"
+    },
+    {
+      "caminho": "Fontes/arquivos/Inter-Variavel.ttf",
+      "bytes": 876576,
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "caminho": "Fontes/arquivos/JetBrainsMono-Variavel.ttf",
+      "bytes": 187208,
+      "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+    },
+    {
+      "caminho": "Fontes/arquivos/Lato-Bold.ttf",
+      "bytes": 656544,
+      "sha256": "8a0aace75d33794eece4b28187bfc1df0bbd2888b5d8a56e01788c8d65d16be1"
+    },
+    {
+      "caminho": "Fontes/arquivos/Lato-Regular.ttf",
+      "bytes": 656568,
+      "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251"
+    },
+    {
+      "caminho": "Fontes/arquivos/Montserrat-Variavel.ttf",
+      "bytes": 744936,
+      "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+    },
+    {
+      "caminho": "Fontes/arquivos/Nunito-Variavel.ttf",
+      "bytes": 276932,
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+    },
+    {
+      "caminho": "Fontes/arquivos/OpenSans-Variavel.ttf",
+      "bytes": 532636,
+      "sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878"
+    },
+    {
+      "caminho": "Fontes/arquivos/PlayfairDisplay-Variavel.ttf",
+      "bytes": 300724,
+      "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6"
+    },
+    {
+      "caminho": "Fontes/arquivos/Poppins-Bold.ttf",
+      "bytes": 155996,
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c"
+    },
+    {
+      "caminho": "Fontes/arquivos/Poppins-Regular.ttf",
+      "bytes": 160316,
+      "sha256": "7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba"
+    },
+    {
+      "caminho": "Fontes/arquivos/Quicksand-Variavel.ttf",
+      "bytes": 124824,
+      "sha256": "39c9b64223561f56aaff6062a6f04063c4fc86809ad6768722c06614d977e1cc"
+    },
+    {
+      "caminho": "Fontes/arquivos/Roboto-Variavel.ttf",
+      "bytes": 488584,
+      "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134"
+    },
+    {
+      "caminho": "Fontes/arquivos/Rubik-Variavel.ttf",
+      "bytes": 359804,
+      "sha256": "1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88"
+    },
+    {
+      "caminho": "Fontes/arquivos/SpaceGrotesk-Variavel.ttf",
+      "bytes": 136676,
+      "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72"
+    },
+    {
+      "caminho": "Imagens/referencia/actual-roblox.png",
+      "bytes": 76322,
+      "sha256": "7f0a73c226aea88028013075890389523117c1fb4f2897bd5d4e1fb53cbec850"
+    },
+    {
+      "caminho": "Imagens/referencia/apple-design.png",
+      "bytes": 86943,
+      "sha256": "bebc97075bd2db38ef24e099dedb15608d7e0df792c7a5639cc0d4c1fbba689b"
+    },
+    {
+      "caminho": "Imagens/referencia/bento-grid.png",
+      "bytes": 88250,
+      "sha256": "4081e4fa6cc08ac5808f8839674bc6ce7274c26409b78e3d6c279743f83907b4"
+    },
+    {
+      "caminho": "Imagens/referencia/cute-kawaii.png",
+      "bytes": 78266,
+      "sha256": "aa276d1327b6d8b1fcd4196d71aa350baff48aca468cfeeef5549229acdf7478"
+    },
+    {
+      "caminho": "Imagens/referencia/dark-mode.png",
+      "bytes": 89355,
+      "sha256": "d406221790d2a76a97d6b7e9e3e228afa3c9ac6f468515879e94fc14e412948e"
+    },
+    {
+      "caminho": "Imagens/referencia/dashboard-ui.png",
+      "bytes": 86646,
+      "sha256": "d9ac1a3cd287587141c028c7773f2819066ea8d8a814eed8e3e7c4d41e6b5804"
+    },
+    {
+      "caminho": "Imagens/referencia/frutiger-aero.png",
+      "bytes": 94051,
+      "sha256": "19007f94ce3fb70b02a3a9d759d5e9abea4b3ab8faf26276a7d1edbfa7bfe17d"
+    },
+    {
+      "caminho": "Imagens/referencia/gaming-ui.png",
+      "bytes": 89178,
+      "sha256": "bf5f96e958529ae60526b5d057e31b95d9406553e47c46f5c7f63d399dc53f6e"
+    },
+    {
+      "caminho": "Imagens/referencia/glassmorphism.png",
+      "bytes": 91200,
+      "sha256": "94b433feb464a7db989b167b0ca6c7b64021a2e05ef132f8c3036e9a1b84fb20"
+    },
+    {
+      "caminho": "Imagens/referencia/google-design.png",
+      "bytes": 92948,
+      "sha256": "3a403d25b0329b126b35ed06775fc2a1f719e4782d6718521bdcff2ef816360f"
+    },
+    {
+      "caminho": "Imagens/referencia/liquid-glass.png",
+      "bytes": 101697,
+      "sha256": "b721b64cb5221ffb86257c37d4940f7ff32d0f96c02187539650d85cd6ef4e1d"
+    },
+    {
+      "caminho": "Imagens/referencia/material3-expressive.png",
+      "bytes": 95051,
+      "sha256": "caa47c5e09f626b11ff199fc548a9f9c1bf1b2405cbcd40e8205b2fe4e67f281"
+    },
+    {
+      "caminho": "Imagens/referencia/minimalista.png",
+      "bytes": 68350,
+      "sha256": "e1b3b680aed8474f417558f474a53a783f137b5c6d86c88b0381b8f72dadb7e6"
+    },
+    {
+      "caminho": "Imagens/referencia/neo-brutalismo.png",
+      "bytes": 91967,
+      "sha256": "64f953e3dc63e64b2712f7cb6e13248ed363561056a5c0fc922aa89a55c694f0"
+    },
+    {
+      "caminho": "Imagens/referencia/old-roblox.png",
+      "bytes": 95068,
+      "sha256": "1f75edad2072390f0515a732521eec05a5579b9e352f12305e7ba17ec6dbe422"
+    },
+    {
+      "caminho": "Imagens/referencia/y2k.png",
+      "bytes": 96002,
+      "sha256": "accb325818eae9c60e20191d1e022db3a3458226903216f42a80c1bd06bce71f"
+    },
+    {
+      "caminho": "Materiais/texturas/bolhas-agua.png",
+      "bytes": 42448,
+      "sha256": "2292b4689e83482647b699c05e50385161ab87af72363d4ea885a54ff6f2c451"
+    },
+    {
+      "caminho": "Materiais/texturas/ceu-frutiger.png",
+      "bytes": 1962,
+      "sha256": "262f0ca88254b9bbedeeeceed195eaedf9f5d3f31425b73544a4d59d4f279b0a"
+    },
+    {
+      "caminho": "Materiais/texturas/couro-escuro.png",
+      "bytes": 156274,
+      "sha256": "0cba3ecad1bdb49d6775c307271d698811c84d3ea1a36b58c641b7d6aa749f03"
+    },
+    {
+      "caminho": "Materiais/texturas/cromo-liquido.png",
+      "bytes": 2281,
+      "sha256": "8594fc2de5f9c2df42981708f94c3319b91747763ce2374aafb06e2a10c3f130"
+    },
+    {
+      "caminho": "Materiais/texturas/fibra-de-carbono.png",
+      "bytes": 3262,
+      "sha256": "f704ce047d59dd58aac4a8aa986adf1ecc04ad684659655685a697b6e6bf3c8b"
+    },
+    {
+      "caminho": "Materiais/texturas/grade-azul.png",
+      "bytes": 1996,
+      "sha256": "b8dcc0090ea573e33dc5cee6cb8d98bb2033ab0891f7e3c9b7df58d3b1acd88a"
+    },
+    {
+      "caminho": "Materiais/texturas/madeira.png",
+      "bytes": 79342,
+      "sha256": "645b1b2ebe3db52acea37a32f91a1d84fcb59c85b335411bde7c39ceddc2a8e8"
+    },
+    {
+      "caminho": "Materiais/texturas/marmore-branco.png",
+      "bytes": 61292,
+      "sha256": "56d271a4d5b9d58d7b50c2faeb7e2dbf1dbf7065ec13cc258da7366647c2b9be"
+    },
+    {
+      "caminho": "Materiais/texturas/mesh-aurora.png",
+      "bytes": 54602,
+      "sha256": "bf19975183cc078b8afd809347989878dcaa6ef9302ed60049643b541da3ee5e"
+    },
+    {
+      "caminho": "Materiais/texturas/mesh-por-do-sol.png",
+      "bytes": 41705,
+      "sha256": "e118774d771ffa1bcfedd0cc53235c1154a0c72f76b11475aeb65a1c74703d1b"
+    },
+    {
+      "caminho": "Materiais/texturas/mesh-rosa-azul.png",
+      "bytes": 46761,
+      "sha256": "f51333b63ff74e66edf40a4f5e8bc3f242661ae209538326125db57fa05a0448"
+    },
+    {
+      "caminho": "Materiais/texturas/metal-escovado.png",
+      "bytes": 171205,
+      "sha256": "8a1fe6956cbd913266b2c87401d2de1177605e0079c1f5735d3b1af010eb9538"
+    },
+    {
+      "caminho": "Materiais/texturas/papel-pautado-rosa.png",
+      "bytes": 11864,
+      "sha256": "2d660efe1b785ccd610a7c6457baf5cbfc12fd79859cd617ab079c8b19b971fb"
+    },
+    {
+      "caminho": "Materiais/texturas/pontos-rosa.png",
+      "bytes": 2917,
+      "sha256": "1d3b9c3f26566aa1a69b6bf3b5240861a17f0d589b138bd5c2345a5bc7c6e2ed"
+    },
+    {
+      "caminho": "Materiais/texturas/quadriculado.png",
+      "bytes": 1618,
+      "sha256": "0221f9a8268adae7b94efe061678d50553942e67a16fdfd54db70d739277e316"
+    },
+    {
+      "caminho": "Materiais/texturas/studs-classicos.png",
+      "bytes": 6645,
+      "sha256": "cde2bcdc52a8e2852d3516f356af6b8c890a892a1dfa0ade5ef8f44f13fa5025"
+    },
+    {
+      "caminho": "Materiais/texturas/tecido-creme.png",
+      "bytes": 136594,
+      "sha256": "9ce2f2a5427c679597f66fe2a21ae0388ee61f624fbe09524e80cdf8b3c2ea4d"
+    },
+    {
+      "caminho": "Materiais/texturas/vidro-gradiente.png",
+      "bytes": 6197,
+      "sha256": "2157a0a607e8617bdff48d1fd94d4e0980ac6ffc9b30010d9f3a058bda685c13"
+    },
+    {
+      "caminho": "Sons/abrir.wav",
+      "bytes": 15920,
+      "sha256": "4ffd82a51402dc3ae15d94ae0fa2d4687ba9c7e58b54db9692f1b075ec602a93"
+    },
+    {
+      "caminho": "Sons/bolha.wav",
+      "bytes": 14156,
+      "sha256": "938a537698116f5c9cb0048a2e0cde42a5ef7b33cdb248be65fce6d1321d7e61"
+    },
+    {
+      "caminho": "Sons/brilho.wav",
+      "bytes": 24740,
+      "sha256": "2acebd85a9825e154491181f35bf0c17424f7effcf7e036610245e7bdfd9582f"
+    },
+    {
+      "caminho": "Sons/clique.wav",
+      "bytes": 6218,
+      "sha256": "7344bca0f4ce87f256216df3b01c16526ab5cc680801cfa58a0e20ede90828bc"
+    },
+    {
+      "caminho": "Sons/coracao.wav",
+      "bytes": 26504,
+      "sha256": "aef2876064ce906a80bd4d94207d790370a2ea3bb8e1341913995c800b6e2f94"
+    },
+    {
+      "caminho": "Sons/digitacao.wav",
+      "bytes": 29474,
+      "sha256": "7df2dce0c8cfa5230300ccb5dd3e4c668e60e2f28f14e8f48a24aa77dd12d4b7"
+    },
+    {
+      "caminho": "Sons/erro.wav",
+      "bytes": 35324,
+      "sha256": "c798daca1029b8c4e17625fb0f1b4c72c39cdd14996aceb42772d154a5dcec08"
+    },
+    {
+      "caminho": "Sons/fechar.wav",
+      "bytes": 14156,
+      "sha256": "e424f11aef5244987c75f71515e0abbde6d77f2c8cf2e8e7254f4d46ce0135da"
+    },
+    {
+      "caminho": "Sons/glitch.wav",
+      "bytes": 35756,
+      "sha256": "e6ac5bb732a6fee6e9d2cda3a54d51ef6ecff2156dc7c6ba617999ceca9cc99e"
+    },
+    {
+      "caminho": "Sons/moeda.wav",
+      "bytes": 33560,
+      "sha256": "801649ad89c093a7e19c8a3753f7ccb57fcbf1bb878eaae97df747220a47b857"
+    },
+    {
+      "caminho": "Sons/nivel.wav",
+      "bytes": 44144,
+      "sha256": "e1243051dbe980067be1b101e765451d55b7b89ef4090fcfcc842101166c057b"
+    },
+    {
+      "caminho": "Sons/notificacao.wav",
+      "bytes": 35324,
+      "sha256": "f87095e7cafd5ca3485b083516eed56c13ed69eeb7efce60f00623f0b0a99e79"
+    },
+    {
+      "caminho": "Sons/obturador.wav",
+      "bytes": 9782,
+      "sha256": "689c398be25a4ea581b3d573418eaf9e9a6e08307bc6c7c93e6b339e09fce054"
+    },
+    {
+      "caminho": "Sons/pop.wav",
+      "bytes": 10628,
+      "sha256": "fc097be3121dd328189b3f5e523ea78d759d29ac948a598da2138d07e045e50b"
+    },
+    {
+      "caminho": "Sons/sucesso.wav",
+      "bytes": 38852,
+      "sha256": "1f65b92f9ae84abb291fe4eca4d6cfaacbc8015c3add837db16ed6c073a29ca8"
+    },
+    {
+      "caminho": "Sons/whoosh.wav",
+      "bytes": 28268,
+      "sha256": "ee1d87f80513ae7cdbf358d653e34db2dc6ef3c283e863eba7385abc3e0cbe30"
+    }
+  ]
+}

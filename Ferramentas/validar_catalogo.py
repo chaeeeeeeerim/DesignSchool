@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Valida catalogo.json, pastas de biblioteca e links internos."""
+"""Valida catalogo, bibliotecas, links, plugin e materiais do DesignSchool."""
+import hashlib
 import json
 import re
 import sys
@@ -13,8 +14,10 @@ pastas_catalogo = set()
 for item in catalogo["bibliotecas"]:
     pasta = RAIZ / item["pasta"]
     pastas_catalogo.add(item["pasta"])
-    if not (pasta / "README.md").is_file():
-        erros.append(f"catalogo aponta para pasta sem README: {item['pasta']}")
+    for arquivo in ("README.md", "tokens.json", "componentes.md",
+                    "referencias.md", "tutorial.md"):
+        if not (pasta / arquivo).is_file():
+            erros.append(f"falta {arquivo} em {item['pasta']}")
 
 for categoria in ("Old", "New", "Profissional", "General"):
     base = RAIZ / "Bibliotecas" / categoria
@@ -22,8 +25,29 @@ for categoria in ("Old", "New", "Profissional", "General"):
         rel = pasta.relative_to(RAIZ).as_posix()
         if rel not in pastas_catalogo:
             erros.append(f"biblioteca fora do catalogo: {rel}")
-        if not (pasta / "README.md").is_file():
-            erros.append(f"biblioteca sem README: {rel}")
+
+for arquivo in ("Plugin/mcp/designschool_mcp.py",
+                "Plugin/cli/designschool.py", "Plugin/README.md",
+                "materiais-manifest.json", "kaname-code.plugin.json",
+                "Referencias/foruns-e-sites.md", "Tutoriais/README.md",
+                "Fontes/arquivos/fontes.css", "Imagens/README.md",
+                "Materiais/README.md", "Sons/README.md",
+                "Componentes/codigo/README.md"):
+    if not (RAIZ / arquivo).is_file():
+        erros.append(f"falta {arquivo}")
+
+manifesto = json.loads(
+    (RAIZ / "materiais-manifest.json").read_text(encoding="utf-8"))
+for item in manifesto["arquivos"]:
+    caminho = RAIZ / item["caminho"]
+    if not caminho.is_file():
+        erros.append(f"material ausente: {item['caminho']}")
+        continue
+    dados = caminho.read_bytes()
+    if len(dados) != item["bytes"]:
+        erros.append(f"tamanho diverge: {item['caminho']}")
+    if hashlib.sha256(dados).hexdigest() != item["sha256"]:
+        erros.append(f"sha256 diverge: {item['caminho']}")
 
 link_re = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 for md in RAIZ.rglob("*.md"):
@@ -40,5 +64,6 @@ if erros:
     for erro in erros:
         print(" -", erro)
     sys.exit(1)
-print("DesignSchool: catalogo com %d bibliotecas, links internos OK."
-      % len(catalogo["bibliotecas"]))
+print("DesignSchool: catalogo com %d bibliotecas, %d materiais, "
+      "links internos OK." % (len(catalogo["bibliotecas"]),
+                              len(manifesto["arquivos"])))

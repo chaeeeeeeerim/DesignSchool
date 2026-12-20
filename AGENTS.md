@@ -29,3 +29,16 @@ Ao trabalhar aqui ou usando daqui:
 - Exemplo de código precisa rodar ou ser marcado como trecho ilustrativo.
 - Português nos guias; nomes de pasta de biblioteca em CamelCase sem acento.
 - Sem emoji na interface dos exemplos; ícone desenhado ou de conjunto aberto.
+
+## Materiais reais (v0.2)
+
+- Toda biblioteca tem `tokens.json`, `componentes.md`, `referencias.md`
+  e `tutorial.md`; leia os quatro antes de construir.
+- Use os arquivos reais: fontes de `Fontes/arquivos/` (com licença),
+  pranchas de `Imagens/referencia/`, texturas de `Materiais/texturas/`,
+  sons de `Sons/`, ícones de `Icones/svg/`.
+- Componente novo nasce em `Componentes/codigo/` na stack pedida.
+- Agente com MCP usa as ferramentas `designschool`; sem MCP, a CLI
+  `Plugin/cli/designschool.py`.
+- Ao adicionar material binário, atualize `materiais-manifest.json`
+  (caminho, bytes, sha256) e rode o validador.

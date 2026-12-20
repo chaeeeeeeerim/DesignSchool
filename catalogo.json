@@ -1,7 +1,7 @@
 {
   "nome": "DesignSchool",
-  "versao": "0.1.0",
-  "descricao": "Índice de bibliotecas de design para agentes de código e humanos.",
+  "versao": "0.2.0",
+  "descricao": "Índice de bibliotecas de design para agentes de código e humanos: estilos, tutoriais, componentes, fontes, imagens, texturas e sons.",
   "categorias": [
     "Old",
     "New",
@@ -22,7 +22,15 @@
         "blocos"
       ],
       "status": "guia-principal",
-      "fonte_oficial": "https://create.roblox.com/docs"
+      "fonte_oficial": "https://create.roblox.com/docs",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/OldRoblox/README.md",
+        "tokens": "Bibliotecas/Old/OldRoblox/tokens.json",
+        "componentes": "Bibliotecas/Old/OldRoblox/componentes.md",
+        "referencias": "Bibliotecas/Old/OldRoblox/referencias.md",
+        "tutorial": "Bibliotecas/Old/OldRoblox/tutorial.md",
+        "imagem": "Imagens/referencia/old-roblox.png"
+      }
     },
     {
       "nome": "Old Apple Design (Aqua e iOS classico)",
@@ -37,7 +45,15 @@
         "retro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/OldApple/README.md",
+        "tokens": "Bibliotecas/Old/OldApple/tokens.json",
+        "componentes": "Bibliotecas/Old/OldApple/componentes.md",
+        "referencias": "Bibliotecas/Old/OldApple/referencias.md",
+        "tutorial": "Bibliotecas/Old/OldApple/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Old Google Design (Holo e Material inicial)",
@@ -52,7 +68,15 @@
         "retro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://m3.material.io/"
+      "fonte_oficial": "https://m3.material.io/",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/OldGoogle/README.md",
+        "tokens": "Bibliotecas/Old/OldGoogle/tokens.json",
+        "componentes": "Bibliotecas/Old/OldGoogle/componentes.md",
+        "referencias": "Bibliotecas/Old/OldGoogle/referencias.md",
+        "tutorial": "Bibliotecas/Old/OldGoogle/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Old Windows Design (XP, Aero e Metro)",
@@ -67,7 +91,15 @@
         "retro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://fluent2.microsoft.design/"
+      "fonte_oficial": "https://fluent2.microsoft.design/",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/OldWindows/README.md",
+        "tokens": "Bibliotecas/Old/OldWindows/tokens.json",
+        "componentes": "Bibliotecas/Old/OldWindows/componentes.md",
+        "referencias": "Bibliotecas/Old/OldWindows/referencias.md",
+        "tutorial": "Bibliotecas/Old/OldWindows/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Old Web Design (Web 2.0)",
@@ -81,7 +113,15 @@
         "gradiente"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://www.webdesignmuseum.org/"
+      "fonte_oficial": "https://www.webdesignmuseum.org/",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/OldWeb/README.md",
+        "tokens": "Bibliotecas/Old/OldWeb/tokens.json",
+        "componentes": "Bibliotecas/Old/OldWeb/componentes.md",
+        "referencias": "Bibliotecas/Old/OldWeb/referencias.md",
+        "tutorial": "Bibliotecas/Old/OldWeb/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Y2K Design",
@@ -96,7 +136,15 @@
         "bolha"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://www.webdesignmuseum.org/"
+      "fonte_oficial": "https://www.webdesignmuseum.org/",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/Y2K/README.md",
+        "tokens": "Bibliotecas/Old/Y2K/tokens.json",
+        "componentes": "Bibliotecas/Old/Y2K/componentes.md",
+        "referencias": "Bibliotecas/Old/Y2K/referencias.md",
+        "tutorial": "Bibliotecas/Old/Y2K/tutorial.md",
+        "imagem": "Imagens/referencia/y2k.png"
+      }
     },
     {
       "nome": "Frutiger Aero",
@@ -111,7 +159,15 @@
         "vidro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://aesthetics.fandom.com/wiki/Frutiger_Aero"
+      "fonte_oficial": "https://aesthetics.fandom.com/wiki/Frutiger_Aero",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/FrutigerAero/README.md",
+        "tokens": "Bibliotecas/Old/FrutigerAero/tokens.json",
+        "componentes": "Bibliotecas/Old/FrutigerAero/componentes.md",
+        "referencias": "Bibliotecas/Old/FrutigerAero/referencias.md",
+        "tutorial": "Bibliotecas/Old/FrutigerAero/tutorial.md",
+        "imagem": "Imagens/referencia/frutiger-aero.png"
+      }
     },
     {
       "nome": "Pixel e Arcade Design",
@@ -126,7 +182,15 @@
         "game-ui"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Pixel_art"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Pixel_art",
+      "arquivos": {
+        "readme": "Bibliotecas/Old/PixelArcade/README.md",
+        "tokens": "Bibliotecas/Old/PixelArcade/tokens.json",
+        "componentes": "Bibliotecas/Old/PixelArcade/componentes.md",
+        "referencias": "Bibliotecas/Old/PixelArcade/referencias.md",
+        "tutorial": "Bibliotecas/Old/PixelArcade/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Liquid Glass Effect (Apple)",
@@ -141,7 +205,15 @@
         "expo-glass-effect"
       ],
       "status": "guia-principal",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/materials"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "arquivos": {
+        "readme": "Bibliotecas/New/LiquidGlassEffect/README.md",
+        "tokens": "Bibliotecas/New/LiquidGlassEffect/tokens.json",
+        "componentes": "Bibliotecas/New/LiquidGlassEffect/componentes.md",
+        "referencias": "Bibliotecas/New/LiquidGlassEffect/referencias.md",
+        "tutorial": "Bibliotecas/New/LiquidGlassEffect/tutorial.md",
+        "imagem": "Imagens/referencia/liquid-glass.png"
+      }
     },
     {
       "nome": "Actual Roblox Design (Roblox atual)",
@@ -156,7 +228,15 @@
         "mobile"
       ],
       "status": "guia-principal",
-      "fonte_oficial": "https://create.roblox.com/docs"
+      "fonte_oficial": "https://create.roblox.com/docs",
+      "arquivos": {
+        "readme": "Bibliotecas/New/ActualRoblox/README.md",
+        "tokens": "Bibliotecas/New/ActualRoblox/tokens.json",
+        "componentes": "Bibliotecas/New/ActualRoblox/componentes.md",
+        "referencias": "Bibliotecas/New/ActualRoblox/referencias.md",
+        "tutorial": "Bibliotecas/New/ActualRoblox/tutorial.md",
+        "imagem": "Imagens/referencia/actual-roblox.png"
+      }
     },
     {
       "nome": "Material 3 Expressive (Google)",
@@ -170,7 +250,15 @@
         "expressive"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://m3.material.io/"
+      "fonte_oficial": "https://m3.material.io/",
+      "arquivos": {
+        "readme": "Bibliotecas/New/Material3Expressive/README.md",
+        "tokens": "Bibliotecas/New/Material3Expressive/tokens.json",
+        "componentes": "Bibliotecas/New/Material3Expressive/componentes.md",
+        "referencias": "Bibliotecas/New/Material3Expressive/referencias.md",
+        "tutorial": "Bibliotecas/New/Material3Expressive/tutorial.md",
+        "imagem": "Imagens/referencia/material3-expressive.png"
+      }
     },
     {
       "nome": "Spatial Design (visionOS e realidade mista)",
@@ -185,7 +273,15 @@
         "vidro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos",
+      "arquivos": {
+        "readme": "Bibliotecas/New/SpatialDesign/README.md",
+        "tokens": "Bibliotecas/New/SpatialDesign/tokens.json",
+        "componentes": "Bibliotecas/New/SpatialDesign/componentes.md",
+        "referencias": "Bibliotecas/New/SpatialDesign/referencias.md",
+        "tutorial": "Bibliotecas/New/SpatialDesign/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "AI Interfaces (interfaces de IA)",
@@ -199,7 +295,15 @@
         "agentes"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Chatbot"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Chatbot",
+      "arquivos": {
+        "readme": "Bibliotecas/New/AIInterfaces/README.md",
+        "tokens": "Bibliotecas/New/AIInterfaces/tokens.json",
+        "componentes": "Bibliotecas/New/AIInterfaces/componentes.md",
+        "referencias": "Bibliotecas/New/AIInterfaces/referencias.md",
+        "tutorial": "Bibliotecas/New/AIInterfaces/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Bento Moderno",
@@ -213,7 +317,15 @@
         "marketing"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Grid_(graphic_design)",
+      "arquivos": {
+        "readme": "Bibliotecas/New/BentoModerno/README.md",
+        "tokens": "Bibliotecas/New/BentoModerno/tokens.json",
+        "componentes": "Bibliotecas/New/BentoModerno/componentes.md",
+        "referencias": "Bibliotecas/New/BentoModerno/referencias.md",
+        "tutorial": "Bibliotecas/New/BentoModerno/tutorial.md",
+        "imagem": "Imagens/referencia/bento-grid.png"
+      }
     },
     {
       "nome": "Apple Design (Human Interface Guidelines)",
@@ -228,7 +340,15 @@
         "macos"
       ],
       "status": "guia-principal",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/AppleDesign/README.md",
+        "tokens": "Bibliotecas/Profissional/AppleDesign/tokens.json",
+        "componentes": "Bibliotecas/Profissional/AppleDesign/componentes.md",
+        "referencias": "Bibliotecas/Profissional/AppleDesign/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/AppleDesign/tutorial.md",
+        "imagem": "Imagens/referencia/apple-design.png"
+      }
     },
     {
       "nome": "Google Design (Material Design)",
@@ -242,7 +362,15 @@
         "android"
       ],
       "status": "guia-principal",
-      "fonte_oficial": "https://m3.material.io/"
+      "fonte_oficial": "https://m3.material.io/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/GoogleDesign/README.md",
+        "tokens": "Bibliotecas/Profissional/GoogleDesign/tokens.json",
+        "componentes": "Bibliotecas/Profissional/GoogleDesign/componentes.md",
+        "referencias": "Bibliotecas/Profissional/GoogleDesign/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/GoogleDesign/tutorial.md",
+        "imagem": "Imagens/referencia/google-design.png"
+      }
     },
     {
       "nome": "Microsoft Fluent Design",
@@ -256,7 +384,15 @@
         "windows"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://fluent2.microsoft.design/"
+      "fonte_oficial": "https://fluent2.microsoft.design/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/MicrosoftFluent/README.md",
+        "tokens": "Bibliotecas/Profissional/MicrosoftFluent/tokens.json",
+        "componentes": "Bibliotecas/Profissional/MicrosoftFluent/componentes.md",
+        "referencias": "Bibliotecas/Profissional/MicrosoftFluent/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/MicrosoftFluent/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "IBM Carbon Design System",
@@ -270,7 +406,15 @@
         "corporativo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://carbondesignsystem.com/"
+      "fonte_oficial": "https://carbondesignsystem.com/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/IBMCarbon/README.md",
+        "tokens": "Bibliotecas/Profissional/IBMCarbon/tokens.json",
+        "componentes": "Bibliotecas/Profissional/IBMCarbon/componentes.md",
+        "referencias": "Bibliotecas/Profissional/IBMCarbon/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/IBMCarbon/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Shopify Polaris",
@@ -284,7 +428,15 @@
         "ecommerce"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://polaris.shopify.com/"
+      "fonte_oficial": "https://polaris.shopify.com/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/ShopifyPolaris/README.md",
+        "tokens": "Bibliotecas/Profissional/ShopifyPolaris/tokens.json",
+        "componentes": "Bibliotecas/Profissional/ShopifyPolaris/componentes.md",
+        "referencias": "Bibliotecas/Profissional/ShopifyPolaris/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/ShopifyPolaris/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Atlassian Design System",
@@ -298,7 +450,15 @@
         "confluence"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://atlassian.design/"
+      "fonte_oficial": "https://atlassian.design/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/AtlassianDesign/README.md",
+        "tokens": "Bibliotecas/Profissional/AtlassianDesign/tokens.json",
+        "componentes": "Bibliotecas/Profissional/AtlassianDesign/componentes.md",
+        "referencias": "Bibliotecas/Profissional/AtlassianDesign/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/AtlassianDesign/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Adobe Spectrum",
@@ -312,7 +472,15 @@
         "criativo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://spectrum.adobe.com/"
+      "fonte_oficial": "https://spectrum.adobe.com/",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/AdobeSpectrum/README.md",
+        "tokens": "Bibliotecas/Profissional/AdobeSpectrum/tokens.json",
+        "componentes": "Bibliotecas/Profissional/AdobeSpectrum/componentes.md",
+        "referencias": "Bibliotecas/Profissional/AdobeSpectrum/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/AdobeSpectrum/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Design Systems Corporativos (guia geral)",
@@ -326,7 +494,15 @@
         "governanca"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Design_system"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Design_system",
+      "arquivos": {
+        "readme": "Bibliotecas/Profissional/DesignSystemsCorporativos/README.md",
+        "tokens": "Bibliotecas/Profissional/DesignSystemsCorporativos/tokens.json",
+        "componentes": "Bibliotecas/Profissional/DesignSystemsCorporativos/componentes.md",
+        "referencias": "Bibliotecas/Profissional/DesignSystemsCorporativos/referencias.md",
+        "tutorial": "Bibliotecas/Profissional/DesignSystemsCorporativos/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Minimalista",
@@ -339,7 +515,15 @@
         "limpo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Minimalism"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Minimalism",
+      "arquivos": {
+        "readme": "Bibliotecas/General/Minimalista/README.md",
+        "tokens": "Bibliotecas/General/Minimalista/tokens.json",
+        "componentes": "Bibliotecas/General/Minimalista/componentes.md",
+        "referencias": "Bibliotecas/General/Minimalista/referencias.md",
+        "tutorial": "Bibliotecas/General/Minimalista/tutorial.md",
+        "imagem": "Imagens/referencia/minimalista.png"
+      }
     },
     {
       "nome": "Flat Design",
@@ -353,7 +537,15 @@
         "cor"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Flat_design"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Flat_design",
+      "arquivos": {
+        "readme": "Bibliotecas/General/FlatDesign/README.md",
+        "tokens": "Bibliotecas/General/FlatDesign/tokens.json",
+        "componentes": "Bibliotecas/General/FlatDesign/componentes.md",
+        "referencias": "Bibliotecas/General/FlatDesign/referencias.md",
+        "tutorial": "Bibliotecas/General/FlatDesign/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Glassmorphism",
@@ -367,7 +559,15 @@
         "glassmorphism"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Glassmorphism"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Glassmorphism",
+      "arquivos": {
+        "readme": "Bibliotecas/General/Glassmorphism/README.md",
+        "tokens": "Bibliotecas/General/Glassmorphism/tokens.json",
+        "componentes": "Bibliotecas/General/Glassmorphism/componentes.md",
+        "referencias": "Bibliotecas/General/Glassmorphism/referencias.md",
+        "tutorial": "Bibliotecas/General/Glassmorphism/tutorial.md",
+        "imagem": "Imagens/referencia/glassmorphism.png"
+      }
     },
     {
       "nome": "Neumorphism",
@@ -381,7 +581,15 @@
         "sombra"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Neumorphism"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Neumorphism",
+      "arquivos": {
+        "readme": "Bibliotecas/General/Neumorphism/README.md",
+        "tokens": "Bibliotecas/General/Neumorphism/tokens.json",
+        "componentes": "Bibliotecas/General/Neumorphism/componentes.md",
+        "referencias": "Bibliotecas/General/Neumorphism/referencias.md",
+        "tutorial": "Bibliotecas/General/Neumorphism/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Claymorphism",
@@ -395,7 +603,15 @@
         "fofo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Claymorphism"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Claymorphism",
+      "arquivos": {
+        "readme": "Bibliotecas/General/Claymorphism/README.md",
+        "tokens": "Bibliotecas/General/Claymorphism/tokens.json",
+        "componentes": "Bibliotecas/General/Claymorphism/componentes.md",
+        "referencias": "Bibliotecas/General/Claymorphism/referencias.md",
+        "tutorial": "Bibliotecas/General/Claymorphism/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Neo-Brutalismo",
@@ -409,7 +625,15 @@
         "sombra-dura"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Brutalist_web_design"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Brutalist_web_design",
+      "arquivos": {
+        "readme": "Bibliotecas/General/NeoBrutalismo/README.md",
+        "tokens": "Bibliotecas/General/NeoBrutalismo/tokens.json",
+        "componentes": "Bibliotecas/General/NeoBrutalismo/componentes.md",
+        "referencias": "Bibliotecas/General/NeoBrutalismo/referencias.md",
+        "tutorial": "Bibliotecas/General/NeoBrutalismo/tutorial.md",
+        "imagem": "Imagens/referencia/neo-brutalismo.png"
+      }
     },
     {
       "nome": "Skeuomorphism",
@@ -423,7 +647,15 @@
         "realismo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Skeuomorph"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Skeuomorph",
+      "arquivos": {
+        "readme": "Bibliotecas/General/Skeuomorphism/README.md",
+        "tokens": "Bibliotecas/General/Skeuomorphism/tokens.json",
+        "componentes": "Bibliotecas/General/Skeuomorphism/componentes.md",
+        "referencias": "Bibliotecas/General/Skeuomorphism/referencias.md",
+        "tutorial": "Bibliotecas/General/Skeuomorphism/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Bento Grid",
@@ -437,7 +669,15 @@
         "cards"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Grid_(graphic_design)",
+      "arquivos": {
+        "readme": "Bibliotecas/General/BentoGrid/README.md",
+        "tokens": "Bibliotecas/General/BentoGrid/tokens.json",
+        "componentes": "Bibliotecas/General/BentoGrid/componentes.md",
+        "referencias": "Bibliotecas/General/BentoGrid/referencias.md",
+        "tutorial": "Bibliotecas/General/BentoGrid/tutorial.md",
+        "imagem": "Imagens/referencia/bento-grid.png"
+      }
     },
     {
       "nome": "Dark Mode (tema escuro)",
@@ -450,7 +690,15 @@
         "tema-escuro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://m3.material.io/styles/color/dark-theme"
+      "fonte_oficial": "https://m3.material.io/styles/color/dark-theme",
+      "arquivos": {
+        "readme": "Bibliotecas/General/DarkMode/README.md",
+        "tokens": "Bibliotecas/General/DarkMode/tokens.json",
+        "componentes": "Bibliotecas/General/DarkMode/componentes.md",
+        "referencias": "Bibliotecas/General/DarkMode/referencias.md",
+        "tutorial": "Bibliotecas/General/DarkMode/tutorial.md",
+        "imagem": "Imagens/referencia/dark-mode.png"
+      }
     },
     {
       "nome": "Cute / Kawaii Design",
@@ -465,7 +713,15 @@
         "fofo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Kawaii"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Kawaii",
+      "arquivos": {
+        "readme": "Bibliotecas/General/CuteKawaii/README.md",
+        "tokens": "Bibliotecas/General/CuteKawaii/tokens.json",
+        "componentes": "Bibliotecas/General/CuteKawaii/componentes.md",
+        "referencias": "Bibliotecas/General/CuteKawaii/referencias.md",
+        "tutorial": "Bibliotecas/General/CuteKawaii/tutorial.md",
+        "imagem": "Imagens/referencia/cute-kawaii.png"
+      }
     },
     {
       "nome": "Gaming UI (interface de jogos)",
@@ -479,7 +735,15 @@
         "jogo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/HUD_(video_games)"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/HUD_(video_games)",
+      "arquivos": {
+        "readme": "Bibliotecas/General/GamingUI/README.md",
+        "tokens": "Bibliotecas/General/GamingUI/tokens.json",
+        "componentes": "Bibliotecas/General/GamingUI/componentes.md",
+        "referencias": "Bibliotecas/General/GamingUI/referencias.md",
+        "tutorial": "Bibliotecas/General/GamingUI/tutorial.md",
+        "imagem": "Imagens/referencia/gaming-ui.png"
+      }
     },
     {
       "nome": "Mobile UI (padroes de celular)",
@@ -493,7 +757,15 @@
         "gestos"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/",
+      "arquivos": {
+        "readme": "Bibliotecas/General/MobileUI/README.md",
+        "tokens": "Bibliotecas/General/MobileUI/tokens.json",
+        "componentes": "Bibliotecas/General/MobileUI/componentes.md",
+        "referencias": "Bibliotecas/General/MobileUI/referencias.md",
+        "tutorial": "Bibliotecas/General/MobileUI/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Web UI (padroes de site e web app)",
@@ -507,7 +779,15 @@
         "responsivo"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout/Responsive_Design"
+      "fonte_oficial": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "arquivos": {
+        "readme": "Bibliotecas/General/WebUI/README.md",
+        "tokens": "Bibliotecas/General/WebUI/tokens.json",
+        "componentes": "Bibliotecas/General/WebUI/componentes.md",
+        "referencias": "Bibliotecas/General/WebUI/referencias.md",
+        "tutorial": "Bibliotecas/General/WebUI/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Desktop UI (padroes de computador)",
@@ -521,7 +801,15 @@
         "menu"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos"
+      "fonte_oficial": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos",
+      "arquivos": {
+        "readme": "Bibliotecas/General/DesktopUI/README.md",
+        "tokens": "Bibliotecas/General/DesktopUI/tokens.json",
+        "componentes": "Bibliotecas/General/DesktopUI/componentes.md",
+        "referencias": "Bibliotecas/General/DesktopUI/referencias.md",
+        "tutorial": "Bibliotecas/General/DesktopUI/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Dashboard UI (paineis e dados)",
@@ -535,7 +823,15 @@
         "grafico"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Data_visualization"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Data_visualization",
+      "arquivos": {
+        "readme": "Bibliotecas/General/DashboardUI/README.md",
+        "tokens": "Bibliotecas/General/DashboardUI/tokens.json",
+        "componentes": "Bibliotecas/General/DashboardUI/componentes.md",
+        "referencias": "Bibliotecas/General/DashboardUI/referencias.md",
+        "tutorial": "Bibliotecas/General/DashboardUI/tutorial.md",
+        "imagem": "Imagens/referencia/dashboard-ui.png"
+      }
     },
     {
       "nome": "E-commerce UI (lojas)",
@@ -549,7 +845,15 @@
         "checkout"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/E-commerce"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/E-commerce",
+      "arquivos": {
+        "readme": "Bibliotecas/General/EcommerceUI/README.md",
+        "tokens": "Bibliotecas/General/EcommerceUI/tokens.json",
+        "componentes": "Bibliotecas/General/EcommerceUI/componentes.md",
+        "referencias": "Bibliotecas/General/EcommerceUI/referencias.md",
+        "tutorial": "Bibliotecas/General/EcommerceUI/tutorial.md",
+        "imagem": null
+      }
     },
     {
       "nome": "Fintech UI (bancos e financas)",
@@ -563,7 +867,28 @@
         "dinheiro"
       ],
       "status": "referencia",
-      "fonte_oficial": "https://en.wikipedia.org/wiki/Fintech"
+      "fonte_oficial": "https://en.wikipedia.org/wiki/Fintech",
+      "arquivos": {
+        "readme": "Bibliotecas/General/FintechUI/README.md",
+        "tokens": "Bibliotecas/General/FintechUI/tokens.json",
+        "componentes": "Bibliotecas/General/FintechUI/componentes.md",
+        "referencias": "Bibliotecas/General/FintechUI/referencias.md",
+        "tutorial": "Bibliotecas/General/FintechUI/tutorial.md",
+        "imagem": null
+      }
     }
-  ]
+  ],
+  "materiais": {
+    "fontes": "Fontes/arquivos/",
+    "imagens": "Imagens/referencia/",
+    "texturas": "Materiais/texturas/",
+    "sons": "Sons/",
+    "icones": "Icones/svg/",
+    "manifesto": "materiais-manifest.json"
+  },
+  "plugin": {
+    "mcp": "Plugin/mcp/designschool_mcp.py",
+    "cli": "Plugin/cli/designschool.py",
+    "adaptadores": "Plugin/README.md"
+  }
 }

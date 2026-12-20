@@ -55,3 +55,33 @@ aplicação a um agente de código.
 - Material proprietário (fonte, ícone, asset de marca) não se redistribui
   aqui; o banco ensina e aponta para a fonte oficial.
 - Toda biblioteca nova entra com README completo e registro no catálogo.
+
+## Novidades da v0.2 — banco cheio
+
+- **Cada uma das 39 bibliotecas** ganhou `tokens.json`, `componentes.md`,
+  `referencias.md` (fóruns e sites atuais) e `tutorial.md` passo a passo.
+- **Fontes reais** em `Fontes/arquivos/`: 16 arquivos `.ttf` abertos
+  (Inter, Roboto, Montserrat, Nunito, IBM Plex Sans, Arimo e mais), com
+  licença OFL ao lado, `fontes.css` e espécime visual.
+- **Imagens de referência** em `Imagens/referencia/`: 16 pranchas
+  originais com tela, componentes e paleta de cada estilo principal.
+- **Materiais** em `Materiais/texturas/`: 18 texturas PNG (studs, papel
+  pautado, mesh, cromo, bolhas, mármore, carbono e mais).
+- **Sons** em `Sons/`: 16 efeitos WAV sintetizados (clique, pop, sucesso,
+  erro, moeda, nível, glitch e mais).
+- **Ícones** em `Icones/svg/`: 30 ícones desenhados, `currentColor`.
+- **Componentes em código** em `Componentes/codigo/`: HTML/CSS/JS, React,
+  React Native/Expo, SwiftUI, Kotlin Compose e Roblox Luau.
+- **Tutoriais aprofundados** em `Tutoriais/` para Apple, Google, Old
+  Roblox, Actual Roblox, Liquid Glass e mais, com medidas e erros comuns.
+- **Fóruns e sites atuais** em `Referencias/foruns-e-sites.md`.
+- **Plugin para vários agentes** em `Plugin/`: servidor MCP em Python
+  puro, CLI, instaladores e adaptadores para Claude Code, Codex, Cursor,
+  Copilot, Windsurf, Cline, Continue, Gemini CLI, Aider, OpenCode e
+  Kaname Code (`@designschool`).
+
+```bash
+python3 Plugin/cli/designschool.py buscar roblox
+python3 Plugin/cli/designschool.py tutorial LiquidGlassEffect
+python3 Plugin/cli/designschool.py instalar ~/meu-projeto
+```

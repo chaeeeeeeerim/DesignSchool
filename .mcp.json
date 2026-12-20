@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "designschool": {
+      "command": "python3",
+      "args": [
+        "Plugin/mcp/designschool_mcp.py"
+      ]
+    }
+  }
+}

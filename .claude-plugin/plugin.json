@@ -1,20 +1,15 @@
 {
   "name": "design-school",
-  "version": "0.1.0",
-  "description": "DesignSchool Plugin/Skill for IA Agents: banco de designs (Apple, Google, Roblox old/atual, Liquid Glass e mais) com guias, componentes, fontes e exemplos para agentes de codigo.",
+  "version": "0.2.0",
+  "description": "Banco de design para agentes: 39 bibliotecas de estilo, tutoriais, componentes em codigo, fontes, imagens, texturas, sons e MCP.",
   "author": {
     "name": "chaeeeeeeerim"
   },
   "homepage": "https://github.com/chaeeeeeeerim/DesignSchool",
   "repository": "https://github.com/chaeeeeeeerim/DesignSchool",
   "license": "MIT",
-  "keywords": [
-    "design",
-    "ui",
-    "apple-design",
-    "material-design",
-    "roblox",
-    "liquid-glass",
-    "skill"
-  ]
+  "skills": "./Skills/",
+  "commands": "./commands/",
+  "agents": "./agents/",
+  "mcpServers": "./.mcp.json"
 }

@@ -1,0 +1,47 @@
+{
+  "nome": "designschool",
+  "apelido": "@designschool",
+  "versao": "0.2.0",
+  "descricao": "Banco de design do Andrew para o Kaname Code: bibliotecas de estilo, tutoriais passo a passo, componentes, fontes reais, imagens, texturas e sons.",
+  "repositorio": "https://github.com/chaeeeeeeerim/DesignSchool",
+  "tipo": "plugin",
+  "ferramentas": [
+    {
+      "nome": "designschool_buscar",
+      "descricao": "Busca bibliotecas de estilo por termo/tag",
+      "transporte": "mcp",
+      "ferramentaMcp": "buscar_design"
+    },
+    {
+      "nome": "designschool_biblioteca",
+      "descricao": "README e guia de uma biblioteca",
+      "transporte": "mcp",
+      "ferramentaMcp": "obter_biblioteca"
+    },
+    {
+      "nome": "designschool_tutorial",
+      "descricao": "Tutorial passo a passo da biblioteca",
+      "transporte": "mcp",
+      "ferramentaMcp": "obter_tutorial"
+    },
+    {
+      "nome": "designschool_tokens",
+      "descricao": "Tokens JSON da biblioteca",
+      "transporte": "mcp",
+      "ferramentaMcp": "obter_tokens"
+    },
+    {
+      "nome": "designschool_materiais",
+      "descricao": "Lista fontes, imagens, texturas e sons reais",
+      "transporte": "mcp",
+      "ferramentaMcp": "listar_materiais"
+    }
+  ],
+  "mcp": {
+    "comando": "python3",
+    "argumentos": [
+      "Plugin/mcp/designschool_mcp.py"
+    ]
+  },
+  "instrucao": "Antes de desenhar UI, busque a biblioteca, leia guia/tokens/componentes e aplique com materiais reais do banco."
+}
