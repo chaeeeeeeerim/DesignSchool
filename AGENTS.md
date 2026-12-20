@@ -1,0 +1,31 @@
+# AGENTS.md - regras do DesignSchool para agentes
+
+Este repositório e um banco de design para agentes de código e humanos.
+Ao trabalhar aqui ou usando daqui:
+
+## Usando o banco
+
+1. Identifique o estilo pedido e localize a biblioteca em `Bibliotecas/`
+   (ou pelo `catalogo.json`). Se o pedido for vago, use
+   `Skills/escolher-estilo/SKILL.md` antes de desenhar qualquer coisa.
+2. Leia o README da biblioteca e o `GUIA.md` se existir. Aplique
+   princípios, assinatura visual e regras de quando evitar.
+3. Não misture bibliotecas (ex.: OldRoblox com ActualRoblox, Material com
+   HIG) sem declarar a mistura e o motivo.
+4. Componente novo segue `Componentes/` (anatomia e estados); cor, raio e
+   espaçamento vem de tokens, não de valor solto repetido.
+5. Termine revisando com `Skills/revisar-ui/SKILL.md` e
+   `Acessibilidade/README.md`. Liste o que aplicou de cada princípio.
+
+## Contribuindo com o banco
+
+- Biblioteca nova: pasta CamelCase na categoria certa (`Old`, `New`,
+  `Profissional`, `General`), README a partir de `Modelos/biblioteca.md`,
+  entrada em `catalogo.json`, validação com
+  `python3 Ferramentas/validar_catalogo.py`.
+- Não commitar fonte, ícone ou asset proprietário (SF, Google Sans,
+  Builder Sans, SF Symbols, logos). Catalogar e apontar para a fonte
+  oficial, com a licença anotada.
+- Exemplo de código precisa rodar ou ser marcado como trecho ilustrativo.
+- Português nos guias; nomes de pasta de biblioteca em CamelCase sem acento.
+- Sem emoji na interface dos exemplos; ícone desenhado ou de conjunto aberto.

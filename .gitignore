@@ -1,0 +1,16 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencias e builds de exemplos
+node_modules/
+dist/
+.expo/
+
+# Segredos nunca entram
+.env
+.env.*
+*.key
+*.pem

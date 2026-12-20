@@ -1,0 +1,42 @@
+{
+  "cor": {
+    "fundo": "#FFFFFF",
+    "superficie": "#F6F6F8",
+    "texto": "#141419",
+    "textoSecundario": "#5C5C66",
+    "acao": "#FF2D78",
+    "sobreAcao": "#FFFFFF",
+    "erro": "#D92D20",
+    "sucesso": "#12805C",
+    "borda": "#E4E4EA"
+  },
+  "espaco": {
+    "xs": 4,
+    "s": 8,
+    "m": 16,
+    "l": 24,
+    "xl": 32
+  },
+  "raio": {
+    "pequeno": 8,
+    "medio": 14,
+    "grande": 24,
+    "pilula": 999
+  },
+  "tipografia": {
+    "familia": "Inter",
+    "escala": [
+      12,
+      14,
+      16,
+      20,
+      28,
+      40
+    ]
+  },
+  "movimento": {
+    "rapido": "150ms",
+    "padrao": "250ms",
+    "curva": "cubic-bezier(0.2, 0, 0, 1)"
+  }
+}

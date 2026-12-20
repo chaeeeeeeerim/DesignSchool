@@ -1,0 +1,19 @@
+{
+  "nome": "DesignSchool",
+  "versao": "0.1.0",
+  "descricao": "Plugin/Skill de design para agentes de código: banco de bibliotecas de estilo com guias, componentes, fontes, tokens e exemplos.",
+  "entrada_agentes": "AGENTS.md",
+  "catalogo": "catalogo.json",
+  "skills": [
+    "Skills/design-school/SKILL.md",
+    "Skills/escolher-estilo/SKILL.md",
+    "Skills/revisar-ui/SKILL.md"
+  ],
+  "bibliotecas": "Bibliotecas/",
+  "categorias": [
+    "Old",
+    "New",
+    "Profissional",
+    "General"
+  ]
+}

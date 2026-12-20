@@ -1,0 +1,9 @@
+---
+description: Usar o banco DesignSchool ao criar ou revisar interfaces
+alwaysApply: false
+---
+
+Leia AGENTS.md e Skills/design-school/SKILL.md deste repositório.
+Escolha uma biblioteca em Bibliotecas/ (índice: catálogo.json), aplique
+princípios e assinatura visual dela, não misture estilos sem declarar e
+revise o resultado com Skills/revisar-ui/SKILL.md.
