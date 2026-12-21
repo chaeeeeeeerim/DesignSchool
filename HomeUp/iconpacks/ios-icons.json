@@ -1,0 +1,249 @@
+{
+ "name": "iOS Icons",
+ "author": "Home Up",
+ "icons": {
+  "com.google.android.youtube": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.netflix.mediaclient": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.spotify.music": {
+   "bg": [
+    "#FC3C44",
+    "#FA2D48"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "tv.twitch.android.app": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.android.chrome": {
+   "bg": [
+    "#0A84FF",
+    "#5E5CE6"
+   ],
+   "glyph": "globe",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.android.settings": {
+   "bg": [
+    "#8E8E93",
+    "#636366"
+   ],
+   "glyph": "gear",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.android.vending": {
+   "bg": [
+    "#0A84FF",
+    "#30B0C7"
+   ],
+   "glyph": "bag",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.google.android.apps.photos": {
+   "bg": [
+    "#FFD60A",
+    "#FF9F0A"
+   ],
+   "glyph": "image",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.android.camera2": {
+   "bg": [
+    "#48484A",
+    "#1C1C1E"
+   ],
+   "glyph": "camera",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.disney.disneyplus": {
+   "bg": [
+    "#5E5CE6",
+    "#BF5AF2"
+   ],
+   "glyph": "star",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.amazon.avod.thirdpartyclient": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.hbo.hbonow": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.globo.globoplay": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.crunchyroll.crunchyroll": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.whatsapp": {
+   "bg": [
+    "#30D158",
+    "#34C759"
+   ],
+   "glyph": "chat",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.instagram.android": {
+   "bg": [
+    "#48484A",
+    "#1C1C1E"
+   ],
+   "glyph": "camera",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.zhiliaoapp.musically": {
+   "bg": [
+    "#FC3C44",
+    "#FA2D48"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "org.telegram.messenger": {
+   "bg": [
+    "#0A84FF",
+    "#64D2FF"
+   ],
+   "glyph": "send",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.discord": {
+   "bg": [
+    "#30D158",
+    "#34C759"
+   ],
+   "glyph": "chat",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.roblox.client": {
+   "bg": [
+    "#FF9F0A",
+    "#FF453A"
+   ],
+   "glyph": "grid",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.mojang.minecraftpe": {
+   "bg": [
+    "#FF9F0A",
+    "#FF453A"
+   ],
+   "glyph": "grid",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.google.android.youtube.tv": {
+   "bg": [
+    "#1C1C1E",
+    "#3A3A3C"
+   ],
+   "glyph": "tv",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.google.android.apps.youtube.music": {
+   "bg": [
+    "#FC3C44",
+    "#FA2D48"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.apple.atve.androidtv.appletv": {
+   "bg": [
+    "#FF3B30",
+    "#FF2D55"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.paramount.plus": {
+   "bg": [
+    "#5E5CE6",
+    "#BF5AF2"
+   ],
+   "glyph": "star",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.android.tv.settings": {
+   "bg": [
+    "#8E8E93",
+    "#636366"
+   ],
+   "glyph": "gear",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  },
+  "com.google.android.tvlauncher": {
+   "bg": [
+    "#FF9F0A",
+    "#FFD60A"
+   ],
+   "glyph": "home",
+   "fg": "#FFFFFF",
+   "style": "ios"
+  }
+ }
+}

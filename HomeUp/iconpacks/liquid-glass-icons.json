@@ -1,0 +1,249 @@
+{
+ "name": "Liquid Glass Icons",
+ "author": "Home Up",
+ "icons": {
+  "com.google.android.youtube": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.netflix.mediaclient": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.spotify.music": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "tv.twitch.android.app": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.android.chrome": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "globe",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.android.settings": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "gear",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.android.vending": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "bag",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.google.android.apps.photos": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "image",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.android.camera2": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "camera",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.disney.disneyplus": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "star",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.amazon.avod.thirdpartyclient": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.hbo.hbonow": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.globo.globoplay": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.crunchyroll.crunchyroll": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.whatsapp": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "chat",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.instagram.android": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "camera",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.zhiliaoapp.musically": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "org.telegram.messenger": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "send",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.discord": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "chat",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.roblox.client": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "grid",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.mojang.minecraftpe": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "grid",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.google.android.youtube.tv": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "tv",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.google.android.apps.youtube.music": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "music",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.apple.atve.androidtv.appletv": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "play",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.paramount.plus": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "star",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.android.tv.settings": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "gear",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  },
+  "com.google.android.tvlauncher": {
+   "bg": [
+    "#FFFFFF",
+    "#DCE9FF"
+   ],
+   "glyph": "home",
+   "fg": "#FFFFFF",
+   "style": "liquid"
+  }
+ }
+}
