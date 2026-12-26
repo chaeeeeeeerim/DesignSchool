@@ -9,7 +9,8 @@
   "skills": [
     "Skills/design-school/SKILL.md",
     "Skills/escolher-estilo/SKILL.md",
-    "Skills/revisar-ui/SKILL.md"
+    "Skills/revisar-ui/SKILL.md",
+    "Skills/liquid-glass/SKILL.md"
   ],
   "mcp": {
     "comando": "python3",

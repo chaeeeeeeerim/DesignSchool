@@ -4,6 +4,20 @@
 
 - [https://developer.apple.com/design/human-interface-guidelines/materials](https://developer.apple.com/design/human-interface-guidelines/materials)
 
+## Skill de implementação neste banco
+
+- [Skills/liquid-glass/SKILL.md](../../../Skills/liquid-glass/SKILL.md) —
+  vidro com refração real na web: renderizador WebGL2 (painéis, lentes,
+  vidro grosso com ray tracing, variante SVG para barra fixa) vendorizado
+  de [tombanaszek1-sketch/liquid-glass-skill](https://github.com/tombanaszek1-sketch/liquid-glass-skill)
+  sob licença MIT, com crédito em
+  [Skills/liquid-glass/ORIGEM.md](../../../Skills/liquid-glass/ORIGEM.md).
+  Esta biblioteca define o estilo e os tokens; a skill implementa.
+  Aviso de desempenho: WebGL/ray tracing é pesado em aparelho fraco
+  (celular de entrada, projetor) — poucos elementos flutuantes, fallback
+  blur/transparência e respeito a `prefers-reduced-motion` e
+  `prefers-reduced-transparency`.
+
 ## Fóruns, comunidades e sites atuais
 
 - [Apple Developer Forums](https://developer.apple.com/forums/)

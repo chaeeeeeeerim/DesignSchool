@@ -40,12 +40,14 @@ def instalar(destino):
             (destino / alvo).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(fonte, destino / alvo)
             print("copiado", alvo)
-    for skill in ["design-school", "escolher-estilo", "revisar-ui"]:
+    for skill in ["design-school", "escolher-estilo", "revisar-ui",
+                  "liquid-glass"]:
         for base in [".claude/skills", ".agents/skills"]:
             alvo = destino / base / skill
-            alvo.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(RAIZ / "Skills" / skill / "SKILL.md",
-                         alvo / "SKILL.md")
+            # Copia a pasta inteira: a liquid-glass precisa dos assets,
+            # das referências e da licença ao lado do SKILL.md.
+            shutil.copytree(RAIZ / "Skills" / skill, alvo,
+                            dirs_exist_ok=True)
             print("skill", base + "/" + skill)
     print("DesignSchool instalado em", destino)
 

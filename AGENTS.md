@@ -16,6 +16,13 @@ Ao trabalhar aqui ou usando daqui:
    espaçamento vem de tokens, não de valor solto repetido.
 5. Termine revisando com `Skills/revisar-ui/SKILL.md` e
    `Acessibilidade/README.md`. Liste o que aplicou de cada princípio.
+6. Vidro com refração real na web (Liquid Glass que entorta o fundo, não
+   só blur) segue `Skills/liquid-glass/SKILL.md`, com o renderizador
+   vendorizado na própria pasta da skill. Vidro só em controle flutuante
+   e poucos elementos: em aparelho fraco (celular de entrada, projetor)
+   o WebGL/ray tracing pesa, então fallback blur/transparência e
+   `prefers-reduced-motion`/`prefers-reduced-transparency` são
+   obrigatórios.
 
 ## Contribuindo com o banco
 

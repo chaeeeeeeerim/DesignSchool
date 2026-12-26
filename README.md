@@ -28,7 +28,7 @@ aplicação a um agente de código.
 |---|---|
 | `Bibliotecas/` | Os estilos: `Old/`, `New/`, `Profissional/` e `General/` |
 | `Componentes/` | Anatomia e estados de botões, cards, navegação, formulários... |
-| `Skills/` | Skills prontas para agentes (design-school, escolher-estilo, revisar-ui) |
+| `Skills/` | Skills prontas para agentes (design-school, escolher-estilo, revisar-ui, liquid-glass) |
 | `Fontes/` | Catálogo de fontes por estilo, com licença de cada uma |
 | `Icones/` | Conjuntos de ícones abertos e proprietários, e quando usar cada um |
 | `Tokens/` | Tokens de design: cor, espaçamento, raio, tipografia |
@@ -79,6 +79,12 @@ aplicação a um agente de código.
   puro, CLI, instaladores e adaptadores para Claude Code, Codex, Cursor,
   Copilot, Windsurf, Cline, Continue, Gemini CLI, Aider, OpenCode e
   Kaname Code (`@designschool`).
+
+- **Skill Liquid Glass com refração real** em
+  [Skills/liquid-glass/](Skills/liquid-glass/SKILL.md): renderizador
+  WebGL2 que entorta o fundo nas bordas (não é só blur), vendorizado de
+  tombanaszek1-sketch/liquid-glass-skill sob MIT, com guia em português,
+  regras de desempenho para aparelho fraco e crédito preservado.
 
 ```bash
 python3 Plugin/cli/designschool.py buscar roblox
